@@ -20,7 +20,7 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 26-EXX26A-16S	C	PS	Biochar	U	3
 27-EXX27A-16S	C	Native Grass	TBA	U	3
 28-EXX28A-16S	C	PS	Biochar	U	4
-29-EXX29A-16S	C	Native Grass	Biochar	U	1
+29-EXX29A-16S	C	Native Grass	Biochar	U	4
 3-EXX3A-16S	C	PS	Control	U	1
 30-EX30A-16S	C	SOBI	Biochar	U	4
 31-EXX31A-16S	C	PS	TBA	U	4
@@ -39,23 +39,23 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 43-EX7B-16S	C	Native Grass	Biochar	L	1
 44-EXX8B-16S	C	PS	TBA	L	1
 45-EXX9B-16S	C	SOBI	Biochar	L	1
-46-EXX10B-16S	C	SOBI	Control	L	1
+46-EXX10B-16S	C	SOBI	Control	L	2
 47-EXX11B-16S	C	Native Grass	TBA	L	2
 48-EX12B-16S	C	Native Grass	Biochar	L	2
 49-EX13B-16S	C	PS	Control	L	2
-5-EX5A-16S	C	PS	Biochar	U	2
+5-EX5A-16S	C	PS	Biochar	U	1
 50-EXX14B-16S	C	SOBI	Biochar	L	2
 51-EXX15B-16S	C	Native Grass	Control	L	2
 52-EX16B-16S	C	PS	Biochar	L	2
 53-EXX17B-16S	C	SOBI	TBA	L	2
 54-EXX18B-16S	C	PS	TBA	L	2
-55-EX19B-16S	C	SOBI	Control	L	2
+55-EX19B-16S	C	SOBI	Control	L	3
 56-EX20B-16S	C	PS	Control	L	3
 57-EX21B-16S	C	Native Grass	Control	L	3
-58-EXX22B-16S	C	SOBI	Biochar	L	4
+58-EXX22B-16S	C	SOBI	Biochar	L	3
 59-EXX23B-16S	C	PS	TBA	L	3
 6-EX6A-16S	C	SOBI	TBA	U	1
-60-EXX24B-16S	C	Native Grass	Biochar	L	2
+60-EXX24B-16S	C	Native Grass	Biochar	L	3
 61-EXX25B-16S	C	SOBI	TBA	L	3
 62-EXX26B-16S	C	PS	Biochar	L	3
 63-EXX27B-16S	C	Native Grass	TBA	L	3
@@ -65,7 +65,7 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 67-EX31B-16S	C	PS	TBA	L	4
 68-EX32B-16S	C	SOBI	Control	L	4
 69-EXX33B-16S	C	Native Grass	TBA	L	4
-7-EX7A-16S	C	Native Grass	Biochar	U	4
+7-EX7A-16S	C	Native Grass	Biochar	U	1
 70-EXX34B-16S	C	PS	Control	L	4
 71-EXX35B-16S	C	Native Grass	Control	L	4
 72-EXX36B-16S	C	SOBI	TBA	L	4
@@ -75,7 +75,7 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 74-2-Jessup-16S	A	Native Grass	Biochar	U	1
 75-3-Jessup-16S	A	PS	Control	L	1
 76-4-Jessup-16S	A	PS	TBA	L	1
-77-5-Jessup-16S	A	SOBI	Biochar	L	1
+77-5-Jessup-16S	A	PS	Biochar	L	1
 78-6-Jessup-16S	A	Native Grass	Biochar	L	1
 79-7-Jessup-16S	A	Native Grass	Control	U	1
 80-8-Jessup-16S	A	Native Grass	Control	L	1
@@ -86,7 +86,7 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 85-13-Jessup-16S	A	Native Grass	TBA	L	1
 86-14-Jessup-16S	A	SOBI	Control	L	1
 87-15-Jessup-16S	A	PS	Control	U	1
-88-16-Jessup-16S	A	Native Grass	Biochar	U	1
+88-16-Jessup-16S	A	SOBI	Biochar	U	1
 89-17-Jessup-16S	A	SOBI	Control	U	1
 90-18-Jessup-16S	A	SOBI	TBA	U	1
 1-SZ1-16S	B	Native Grass	Control	U	1
@@ -110,7 +110,7 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 26-SZ26-16S	B	PS	Biochar	U	3
 27-SZ27-16S	B	Native Grass	TBA	U	3
 28-SZ28-16S	B	PS	Biochar	U	4
-29-SZ29-16S	B	Native Grass	Biochar	U	1
+29-SZ29-16S	B	Native Grass	Biochar	U	4
 3-SZ3-16S	B	PS	Control	U	1
 30-SZ30-16S	B	SOBI	Biochar	U	4
 31-SZ31-16S	B	PS	TBA	U	4
@@ -129,23 +129,23 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 43-SZ7B-16S	B	Native Grass	Biochar	L	1
 44-SZ8B-16S	B	PS	TBA	L	1
 45-SZ9B-16S	B	SOBI	Biochar	L	1
-46-SZ10B-16S	B	SOBI	Control	L	1
+46-SZ10B-16S	B	SOBI	Control	L	2
 47-SZ11B-16S	B	Native Grass	TBA	L	2
 48-SZ12B-16S	B	Native Grass	Biochar	L	2
 49-SZ13B-16S	B	PS	Control	L	2
-5-SZ5-16S	B	PS	Biochar	U	2
+5-SZ5-16S	B	PS	Biochar	U	1
 50-SZ14B-16S	B	SOBI	Biochar	L	2
 51-SZ15B-16S	B	Native Grass	Control	L	2
 52-SZ16B-16S	B	PS	Biochar	L	2
 53-SZ17B-16S	B	SOBI	TBA	L	2
 54-SZ18B-16S	B	PS	TBA	L	2
-55-SZ19B-16S	B	SOBI	Control	L	2
+55-SZ19B-16S	B	SOBI	Control	L	3
 56-SZ20B-16S	B	PS	Control	L	3
 57-SZ21B-16S	B	Native Grass	Control	L	3
 58-SZ22B-16S	B	SOBI	Biochar	L	3
 59-SZ23B-16S	B	PS	TBA	L	3
 6-SZ6-16S	B	SOBI	TBA	U	1
-60-SZ24B-16S	B	Native Grass	Biochar	L	2
+60-SZ24B-16S	B	Native Grass	Biochar	L	3
 61-SZ25B-16S	B	SOBI	TBA	L	3
 62-SZ26B-16S	B	PS	Biochar	L	3
 63-SZ27B-16S	B	Native Grass	TBA	L	3
@@ -155,7 +155,7 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 67-SZ31B-16S	B	PS	TBA	L	4
 68-SZ32B-16S	B	SOBI	Control	L	4
 69-SZ33B-16S	B	Native Grass	TBA	L	4
-7-SZ7-16S	B	Native Grass	Biochar	U	4
+7-SZ7-16S	B	Native Grass	Biochar	U	1
 70-SZ34B-16S	B	PS	Control	L	4
 71-SZ35B-16S	B	Native Grass	Control	L	4
 72-SZ36B-16S	B	SOBI	TBA	L	4
@@ -182,7 +182,7 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 26-26A-16S	D	PS	Biochar	U	3
 27-27A-16S	D	Native Grass	TBA	U	3
 28-28A-16S	D	PS	Biochar	U	4
-29-29A-16S	D	Native Grass	Biochar	U	1
+29-29A-16S	D	Native Grass	Biochar	U	4
 03-3A-16S	D	PS	Control	U	1
 30-30A-16S	D	SOBI	Biochar	U	4
 31-31A-16S	D	PS	TBA	U	4
@@ -201,23 +201,23 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 43-7B-16S	D	Native Grass	Biochar	L	1
 44-8B-16S	D	PS	TBA	L	1
 45-9B-16S	D	SOBI	Biochar	L	1
-46-10B-16S	D	SOBI	Control	L	1
+46-10B-16S	D	SOBI	Control	L	2
 47-11B-16S	D	Native Grass	TBA	L	2
 48-12B-16S	D	Native Grass	Biochar	L	2
 49-13B-16S	D	PS	Control	L	2
-05-5A-16S	D	PS	Biochar	U	2
+05-5A-16S	D	PS	Biochar	U	1
 50-14B-16S	D	SOBI	Biochar	L	2
 51-15B-16S	D	Native Grass	Control	L	2
 52-16B-16S	D	PS	Biochar	L	2
 53-17B-16S	D	SOBI	TBA	L	2
 54-18B-16S	D	PS	TBA	L	2
-55-19B-16S	D	SOBI	Control	L	2
+55-19B-16S	D	SOBI	Control	L	3
 56-20B-16S	D	PS	Control	L	3
 57-21B-16S	D	Native Grass	Control	L	3
-58-22B-16S	D	SOBI	Biochar	L	4
+58-22B-16S	D	SOBI	Biochar	L	3
 59-23B-16S	D	PS	TBA	L	3
 06-6A-16S	D	SOBI	TBA	U	1
-60-24B-16S	D	Native Grass	Biochar	L	2
+60-24B-16S	D	Native Grass	Biochar	L	3
 61-25B-16S	D	SOBI	TBA	L	3
 62-26B-16S	D	PS	Biochar	L	3
 63-27B-16S	D	Native Grass	TBA	L	3
@@ -227,7 +227,7 @@ sample-id	TimePeriod	Species	Amendment	SoilProfile	Block
 67-31B-16S	D	PS	TBA	L	4
 68-32B-16S	D	SOBI	Control	L	4
 69-33B-16S	D	Native Grass	TBA	L	4
-07-7A-16S	D	Native Grass	Biochar	U	4
+07-7A-16S	D	Native Grass	Biochar	U	1
 70-34B-16S	D	PS	Control	L	4
 71-35B-16S	D	Native Grass	Control	L	4
 72-36B-16S	D	SOBI	TBA	L	4
